@@ -1,5 +1,5 @@
-const CACHE = "jitsumu-static-417bbd14";
-const ASSETS = ["./","./assets/index-fjaZNxOA.js","./assets/base64-js-CXg7W1Dj.js","./assets/lib-BGZRgnJH.js","./assets/lib-CSs_hc89.js","./assets/index-DcLqKzDk.css"];
+const CACHE = "jitsumu-static-a6ecc5b1";
+const ASSETS = ["./","./assets/index-BwFQVtQJ.js","./assets/base64-js-CjlJLvOI.js","./assets/lib-CnI3FE5P.js","./assets/lib-tYjXNQhb.js","./assets/index-DcLqKzDk.css"];
 self.addEventListener('install', (event) => event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (event) => event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith('jitsumu-static-') && key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (event) => {
